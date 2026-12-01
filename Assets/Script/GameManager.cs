@@ -67,7 +67,6 @@ public class GameManager : MonoBehaviour
 
     public void Restart()
     {
-        if(isGameOver) isGameOver = false;
         
         Time.timeScale = 1f;
 
