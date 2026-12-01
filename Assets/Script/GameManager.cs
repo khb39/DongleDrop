@@ -59,7 +59,6 @@ public class GameManager : MonoBehaviour
         if (isGameOver) return; // 중복 호출 방지
         isGameOver = true;
 
-        Debug.Log("게임메니저 게임오버 실행");
         canvas.enabled = true;
 
         Time.timeScale = 0f; // 게임 정지
