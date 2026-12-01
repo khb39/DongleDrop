@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class DongleDroper : MonoBehaviour
+public class DongleDropper : MonoBehaviour
 {
     [Header("스폰 포인터 오브젝트")]
     [SerializeField] private GameObject spawnPointer;

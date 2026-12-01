@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5219088760686708098}
   - component: {fileID: 7328800336584814884}
   - component: {fileID: 3801275298218774449}
-  - component: {fileID: -7894789235007193083}
+  - component: {fileID: -4102161934540887496}
   m_Layer: 0
   m_Name: No.2
   m_TagString: Untagged
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.275, y: 0.275, z: 0.275}
+  m_LocalScale: {x: 0.35, y: 0.35, z: 0.35}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -77,7 +77,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 1f053ac86a21a784e9cb775ecc94faf4, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b5aff11ff1f7c5947971e447330e1dd1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -162,9 +162,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac22e5caeaae1214d896e39ff2b92d63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dongleLevel: 1
+  dongleLevel: 2
   rb: {fileID: 0}
---- !u!114 &-7894789235007193083
+--- !u!114 &-4102161934540887496
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
