@@ -1,8 +1,11 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
+
+    [SerializeField] private Canvas canvas;
 
     [Header("레벨 순서대로")]
     [SerializeField] private Dongle[] donglePrefabs;
@@ -26,6 +29,7 @@ public class GameManager : MonoBehaviour
     {
         Instance = this;
     }
+
 
     //동글 생성
     public Dongle SpawnNewDongle(Vector3 position)
@@ -56,7 +60,18 @@ public class GameManager : MonoBehaviour
         isGameOver = true;
 
         Debug.Log("게임메니저 게임오버 실행");
+        canvas.enabled = true;
 
         Time.timeScale = 0f; // 게임 정지
+    }
+
+    public void Restart()
+    {
+        if(isGameOver) isGameOver = false;
+        
+        Time.timeScale = 1f;
+
+        Scene currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.buildIndex);
     }
 }
